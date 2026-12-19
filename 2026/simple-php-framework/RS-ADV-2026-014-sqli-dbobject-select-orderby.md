@@ -290,9 +290,8 @@ grep -iE "[?&](sort|order|dir|column|col)=[^&]*(select|sleep|\(|%28|`|%60| )" ac
 The vulnerability was identified and reported by:
 
 - **Researcher:** Kembolle Amilkar
-- **Organization:** RedScan Academy — Offensive Security
-- **Contact:** [EMAIL]
-- **Profile:** [GitHub / LinkedIn / website]
+- **Email:** [contato@kembolle.com.br]
+- **Website:** [www.kembolle.com.br]
 
 Acknowledgments:
 
@@ -334,6 +333,6 @@ Use of the information in this document is the sole responsibility of the reader
 
 For corrections, updates or additional information:
 
-- **Email:** [EMAIL]
-- **Website:** [WEBSITE]
-- **PGP key:** [LINK OR FINGERPRINT]
+- **Researcher:** Kembolle Amilkar
+- **Email:** [contato@kembolle.com.br]
+- **Website:** [www.kembolle.com.br]
