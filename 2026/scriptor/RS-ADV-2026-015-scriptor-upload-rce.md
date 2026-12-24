@@ -1,8 +1,8 @@
 # Security Advisory — Authenticated Arbitrary File Upload leading to Remote Code Execution in Scriptor
 
 **Internal ID:** RS-ADV-2026-015
-**CVE:** pending (not assigned)
-**Status:** draft for disclosure
+**CVE:** [CVE-2026-154866](https://www.cve.org/CVERecord?id=CVE-2026-154866)
+**Status:** published
 
 ---
 

@@ -1,8 +1,8 @@
 # Security Advisory — Authentication Brute-Force Protection Bypass via Session-Stored Counter in Scriptor
 
 **Internal ID:** RS-ADV-2026-016
-**CVE:** pending (not assigned)
-**Status:** draft for disclosure
+**CVE:** [CVE-2026-154867](https://www.cve.org/CVERecord?id=CVE-2026-154867)
+**Status:** published
 
 ---
 
