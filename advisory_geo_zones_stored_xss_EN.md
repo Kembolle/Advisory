@@ -1,8 +1,8 @@
 # Security Advisory — Stored XSS in `admin/geo_zones.php`
 
 **Internal ID:** RS-ADV-2026-011
-**CVE:** pending (not assigned)
-**Status:** draft for disclosure
+**CVE:** [CVE-2026-154852](https://www.cve.org/CVERecord?id=CVE-2026-154852)
+**Status:** published
 
 ---
 

@@ -1,8 +1,8 @@
 # Security Advisory — SQL Injection in `admin/stats_campaigns.php` (`campaigns` class)
 
 **Internal ID:** RS-ADV-2026-013
-**CVE:** pending (not assigned)
-**Status:** draft for disclosure
+**CVE:** [CVE-2026-154851](https://www.cve.org/CVERecord?id=CVE-2026-154851)
+**Status:** published
 
 ---
 

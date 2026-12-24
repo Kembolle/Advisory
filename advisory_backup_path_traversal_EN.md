@@ -1,8 +1,8 @@
 # Security Advisory — Path Traversal / Arbitrary File Read in `admin/backup.php`
 
 **Internal ID:** RS-ADV-2026-012
-**CVE:** pending (not assigned)
-**Status:** draft for disclosure
+**CVE:** [CVE-2026-154853](https://www.cve.org/CVERecord?id=CVE-2026-154853)
+**Status:** published
 
 ---
 
