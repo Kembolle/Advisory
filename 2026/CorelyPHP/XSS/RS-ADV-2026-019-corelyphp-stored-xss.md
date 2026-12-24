@@ -1,8 +1,8 @@
 # Security Advisory — Stored Cross-Site Scripting (XSS) in `public/handlers/functions.php` and admin article views of CorelyPHP
 
 **Internal ID:** RS-ADV-2026-019
-**CVE:** pending (not assigned)
-**Status:** draft for disclosure
+**CVE:** [CVE-2026-159347](https://vuldb.com/vuln/464977)
+**Status:** published
 
 ---
 
