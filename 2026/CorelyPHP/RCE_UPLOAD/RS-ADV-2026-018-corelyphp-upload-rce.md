@@ -1,8 +1,8 @@
 # Security Advisory — Authenticated Arbitrary File Upload leading to Remote Code Execution in CorelyPHP
 
 **Internal ID:** RS-ADV-2026-018
-**CVE:** pending (not assigned)
-**Status:** draft for disclosure
+**CVE:** [CVE-2026-159346](https://vuldb.com/vuln/464976)
+**Status:** published
 
 ---
 
