@@ -1,8 +1,8 @@
 # Security Advisory — Authenticated Arbitrary File Upload leading to Remote Code Execution in AGcms
 
 **Internal ID:** RS-ADV-2026-017
-**CVE:** pending (not assigned)
-**Status:** draft for disclosure
+**CVE:** [CVE-2026-156202](https://www.cve.org/CVERecord?id=CVE-2026-156202)
+**Status:** published
 
 ---
 
