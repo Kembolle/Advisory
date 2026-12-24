@@ -1,8 +1,8 @@
 # Security Advisory — Arbitrary File Upload leading to Remote Code Execution in `admin/upload.php`
 
 **Internal ID:** RS-ADV-2026-019
-**CVE:** pending (not assigned)
-**Status:** draft for disclosure
+**CVE:** [CVE-2026-156517](https://www.cve.org/CVERecord?id=CVE-2026-156517)
+**Status:** published
 
 ---
 
