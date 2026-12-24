@@ -1,8 +1,8 @@
 # Security Advisory — Unauthenticated SQL Injection in `full_photo.php`
 
 **Internal ID:** RS-ADV-2026-018
-**CVE:** pending (not assigned)
-**Status:** draft for disclosure
+**CVE:** [CVE-2026-156516](https://www.cve.org/CVERecord?id=CVE-2026-156516)
+**Status:** published
 
 ---
 
